@@ -1,6 +1,5 @@
-![image](https://github.com/SSWConsulting/SSW.MegaMenu/assets/106663901/7985f770-5fa6-4bbc-820c-7084f060d19d)
+![image](https://github.com/SSWConsulting/SSW.MegaMenu/assets/106663901/4373366f-a6df-4397-b8f3-f90d21908f8e)
 
-![image](https://github.com/SSWConsulting/SSW.MegaMenu/assets/106663901/85bee946-0e4e-483e-a338-14c4a50778e8)
 
 # Welcome to the SSW.MegaMenu Wiki!
 We've taken our website up a notch with NextJS and TinaCMS! 
