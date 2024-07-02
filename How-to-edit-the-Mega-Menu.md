@@ -12,4 +12,4 @@ More informtion: [Creating/Editing content on the SSW.Website](https://github.co
 
 **Figure: Use TinaCMS to edit the Mega Menu content**
 
-**Note:** If you need to make non-content changes to the Mega Menu, you should create  new Issue on [SSW.MegaMenu | Issues](https://github.com/SSWConsulting/SSW.MegaMenu/issues).
+**Note:** If you need to make non-content changes to the Mega Menu, create a new Issue on [SSW.MegaMenu Repo](https://github.com/SSWConsulting/SSW.MegaMenu/issues) and follow up with the team.
